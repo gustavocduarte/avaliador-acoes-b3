@@ -1,54 +1,54 @@
 ticker,cnpj,segmento_setorial
 BEEF3,67620377000114,Carnes e Derivados
 USIM5,60894730000105,Siderurgia
-SUZB3,16404287000155,Papel e Celulose
 CYRE3,73178600000118,Incorporações
-AZZA3,16590234000176,Tecidos. Vestuário e Calçados
+SUZB3,16404287000155,Papel e Celulose
+POMO4,88611835000129,Material Rodoviário
 ISAE4,02998611000104,Energia Elétrica
+AZZA3,16590234000176,Tecidos. Vestuário e Calçados
 BBDC3,60746948000112,Bancos
 CEAB3,45242914000105,Tecidos. Vestuário e Calçados
-POMO4,88611835000129,Material Rodoviário
 BBDC4,60746948000112,Bancos
 COGN3,02800026000140,Serviços Educacionais
-CMIG4,17155730000164,Energia Elétrica
 ASAI3,06057223000171,Alimentos
+CMIG4,17155730000164,Energia Elétrica
 LREN3,92754738000162,Tecidos. Vestuário e Calçados
 PETR4,33000167000101,Exploração. Refino e Distribuição
-YDUQ3,08807432000110,Serviços Educacionais
 BBAS3,00000000000191,Bancos
+YDUQ3,08807432000110,Serviços Educacionais
+DIRR3,16614075000100,Incorporações
 IGTI11,60543816000193,Exploração de Imóveis
 SANB11,90400888000142,Bancos
-DIRR3,16614075000100,Incorporações
 CURY3,08797760000183,Incorporações
 BRAP4,03847461000192,Minerais Metálicos
 ALOS3,05878397000132,Exploração de Imóveis
-PETR3,33000167000101,Exploração. Refino e Distribuição
-BBSE3,17344597000194,Seguradoras
 BRAV3,12091809000155,Exploração. Refino e Distribuição
+BBSE3,17344597000194,Seguradoras
+PETR3,33000167000101,Exploração. Refino e Distribuição
 ITSA4,61532644000115,Holdings Diversificadas
 TIMS3,02421421000111,Telecomunicações
 TEND3,71476527000135,Incorporações
-UGPA3,33256439000139,Exploração. Refino e Distribuição
 MBRF3,03853896000140,Carnes e Derivados
+UGPA3,33256439000139,Exploração. Refino e Distribuição
 KLBN11,89637490000145,Papel e Celulose
-VBBR3,34274233000102,Distribuição de Combustíveis
-PSSA3,02149205000169,Seguradoras
 RENT3,16670085000155,Aluguel de carros
+PSSA3,02149205000169,Seguradoras
+VBBR3,34274233000102,Distribuição de Combustíveis
 MOTV3,02846056000197,Exploração de Rodovias
 RDOR3,06047087000139,Serv.Méd.Hospit..Análises e Diagnósticos
-ITUB4,60872504000123,Bancos
 VAMO3,23373000000132,Aluguel de carros
+ITUB4,60872504000123,Bancos
 CPFE3,02429144000193,Energia Elétrica
 VIVA3,33839910000111,Acessórios
 TAEE11,07859971000130,Energia Elétrica
-GOAU4,92690783000109,Siderurgia
 PRIO3,10629105000168,Exploração. Refino e Distribuição
 AXIA3,00001180000126,Energia Elétrica
+GOAU4,92690783000109,Siderurgia
 VIVT3,02558157000162,Telecomunicações
-HYPE3,02932074000191,Medicamentos e Outros Produtos
+CPLE3,76483817000120,Energia Elétrica
 EGIE3,02474103000119,Energia Elétrica
 CXSE3,22543331000100,Seguradoras
-CPLE3,76483817000120,Energia Elétrica
+HYPE3,02932074000191,Medicamentos e Outros Produtos
 FLRY3,60840055000131,Serv.Méd.Hospit..Análises e Diagnósticos
 SBSP3,43776517000180,Água e Saneamento
 SMFT3,07594978000178,Atividades Esportivas
@@ -56,16 +56,16 @@ ABEV3,07526557000100,Cervejas e Refrigerantes
 VALE3,33592510000154,Minerais Metálicos
 RAIL3,02387241000160,Transporte Ferroviário
 CMIN3,08902291000115,Minerais Metálicos
-MULT3,07816890000153,Exploração de Imóveis
 BPAC11,30306294000145,Bancos
 B3SA3,09346601000125,Serviços Financeiros Diversos
 ENGI11,00864214000106,Energia Elétrica
+MULT3,07816890000153,Exploração de Imóveis
 GGBR4,33611500000119,Siderurgia
 CSMG3,17281106000103,Água e Saneamento
 TOTS3,53113791000122,Programas e Serviços
 EQTL3,03220438000173,Energia Elétrica
-EMBJ3,07689002000189,Material Aeronáutico e de Defesa
 ENEV3,04423567000121,Energia Elétrica
+EMBJ3,07689002000189,Material Aeronáutico e de Defesa
 RADL3,61585865000151,Medicamentos e Outros Produtos
 WEGE3,84429695000111,Motores . Compressores e Outros
 AURE3,28594234000123,Energia Elétrica
