@@ -14,6 +14,7 @@ COGN3,02800026000140,Serviços Educacionais
 PETR4,33000167000101,Exploração. Refino e Distribuição
 CMIG4,17155730000164,Energia Elétrica
 ASAI3,06057223000171,Alimentos
+VAMO3,23373000000132,Aluguel de carros
 KLBN11,89637490000145,Papel e Celulose
 BRAV3,12091809000155,Exploração. Refino e Distribuição
 PETR3,33000167000101,Exploração. Refino e Distribuição
@@ -26,8 +27,6 @@ PSSA3,02149205000169,Seguradoras
 BBSE3,17344597000194,Seguradoras
 TIMS3,02421421000111,Telecomunicações
 TEND3,71476527000135,Incorporações
-VAMO3,23373000000132,Aluguel de carros
-RDOR3,06047087000139,Serv.Méd.Hospit..Análises e Diagnósticos
 MBRF3,03853896000140,Carnes e Derivados
 VBBR3,34274233000102,Distribuição de Combustíveis
 MOTV3,02846056000197,Exploração de Rodovias
@@ -38,36 +37,37 @@ PRIO3,10629105000168,Exploração. Refino e Distribuição
 UGPA3,33256439000139,Exploração. Refino e Distribuição
 CURY3,08797760000183,Incorporações
 BRAP4,03847461000192,Minerais Metálicos
-ABEV3,07526557000100,Cervejas e Refrigerantes
 TAEE11,07859971000130,Energia Elétrica
 GOAU4,92690783000109,Siderurgia
 HYPE3,02932074000191,Medicamentos e Outros Produtos
 AXIA3,00001180000126,Energia Elétrica
 CPLE3,76483817000120,Energia Elétrica
-EGIE3,02474103000119,Energia Elétrica
 FLRY3,60840055000131,Serv.Méd.Hospit..Análises e Diagnósticos
 VIVT3,02558157000162,Telecomunicações
 CXSE3,22543331000100,Seguradoras
 ITSA4,61532644000115,Holdings Diversificadas
+EGIE3,02474103000119,Energia Elétrica
 SBSP3,43776517000180,Água e Saneamento
 SMFT3,07594978000178,Atividades Esportivas
 DIRR3,16614075000100,Incorporações
+ABEV3,07526557000100,Cervejas e Refrigerantes
 ITUB4,60872504000123,Bancos
 RAIL3,02387241000160,Transporte Ferroviário
-BPAC11,30306294000145,Bancos
 ENGI11,00864214000106,Energia Elétrica
 MULT3,07816890000153,Exploração de Imóveis
 B3SA3,09346601000125,Serviços Financeiros Diversos
 CMIN3,08902291000115,Minerais Metálicos
 GGBR4,33611500000119,Siderurgia
+BPAC11,30306294000145,Bancos
 CSMG3,17281106000103,Água e Saneamento
 TOTS3,53113791000122,Programas e Serviços
+RDOR3,06047087000139,Serv.Méd.Hospit..Análises e Diagnósticos
 VALE3,33592510000154,Minerais Metálicos
 EQTL3,03220438000173,Energia Elétrica
 ENEV3,04423567000121,Energia Elétrica
 EMBJ3,07689002000189,Material Aeronáutico e de Defesa
-RADL3,61585865000151,Medicamentos e Outros Produtos
 WEGE3,84429695000111,Motores . Compressores e Outros
+RADL3,61585865000151,Medicamentos e Outros Produtos
 AURE3,28594234000123,Energia Elétrica
 CSAN3,50746577000115,Exploração. Refino e Distribuição
 CSNA3,33042730000104,Siderurgia
